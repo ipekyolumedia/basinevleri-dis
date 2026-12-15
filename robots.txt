@@ -1,0 +1,4 @@
+# Demo aşaması: sayfalarda <meta name="robots" content="noindex, nofollow"> var.
+# Tarama engellenmez; engellenirse arama motoru noindex etiketini göremez.
+User-agent: *
+Allow: /
